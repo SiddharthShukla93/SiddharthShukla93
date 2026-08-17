@@ -50,7 +50,7 @@ A web-based platform designed to provide users with a simple and intuitive job-s
 
 🎮 Rock Paper Scissors
 
-An interactive browser-based game built using HTML, CSS and JavaScript.
+An interactive browser-based game built using python.
 
 ---
 
